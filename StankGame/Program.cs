@@ -39,7 +39,7 @@ namespace StankGame
             {
                 if (monster.Health <= 0)
                 {
-                    Console.WriteLine($"You have defeated the {monster.Name}!");
+                    Console.WriteLine($"You have defeated the {monster.Name}! Nice!");
                     break;
                 }
                 else
