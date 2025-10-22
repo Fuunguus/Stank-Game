@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StankGame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+73601f5c64e2f808feffa97445163814bc5ba130")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85f1585f5184e4ccf42a1db723d9281fee5fc6d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("StankGame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StankGame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

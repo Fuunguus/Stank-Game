@@ -17,17 +17,33 @@ namespace StankGame
             return monsters[index];
         }
 
-        static void Main(string[] args)
+        private static void CurrentInventory(List<Item> inventory)
+        {
+            Console.WriteLine("Your items:");
+            Console.WriteLine(inventory);
+        }
+
+            static void Main(string[] args)
         {
             var player = new Player("Stankman", 100);
 
             // List of Monsters
             var monsters = new List<Monster>
             {
-                new Monster("Orc", 10, 5),
-                new Monster("Rasmus", 15, 7),
-                new Monster("Goblin", 8, 3)
+                new Monster("Orc", 4, 1),
+                new Monster("Rasmus", 4, 1),
+                new Monster("Goblin", 4, 1),
+                new Monster("Troll", 4, 1)
             };
+
+            var items = new List<Item>
+            {
+                new Item("Health Potion", "Restores 20 HP"),
+                new Item("Banana peel", "Causes enemy to slip, letting you kill it instantly"),
+                new Item("Sword", "A sharp blade that increases attack power")
+            };
+
+            var inventory = new List<Item>();
 
             Console.WriteLine("Welcome to Stank Game!");
 
@@ -40,7 +56,12 @@ namespace StankGame
                 if (monster.Health <= 0)
                 {
                     Console.WriteLine($"You have defeated the {monster.Name}! Nice!");
-                    break;
+                    monster.Health = 4; // Reset monster health for simplicity
+                    inventory.Add(items[_random.Next(items.Count)]);
+                    Console.WriteLine("You found an item!");
+                    monster = RandomMonsterEncounter(monsters);
+                    Console.WriteLine($"You are now getting attacked by {monster.Name}");
+                  
                 }
                 else
                 {
@@ -49,6 +70,7 @@ namespace StankGame
 
                     Console.WriteLine("What do you want to do? type number and press enter\n1: Attack\n2: Check items\n");
                     string input = Console.ReadLine();
+                    Console.Clear();
 
                     if (input == "1")
                     {
@@ -66,7 +88,18 @@ namespace StankGame
                     else if (input == "2")
                     {
                         Console.WriteLine("You chose to check items!");
-                        // Item checking logic would go here
+                        if (inventory.Count > 0)
+                        {
+                            Console.WriteLine("Your inventory contains:");
+                            foreach (var item in inventory)
+                            {
+                                Console.WriteLine($"- {item.Name}: {item.Description}");
+                            }
+                        }
+                        else
+                            Console.WriteLine("Your inventory is empty. Boohoo!");
+                            Console.ReadLine();
+                            Console.Clear();
                     }
                     else
                     {

@@ -12,3 +12,18 @@ C:\Users\victo\Desktop\datamatikker\1 semester\programmering\StankGame\StankGame
 C:\Users\victo\Desktop\datamatikker\1 semester\programmering\StankGame\StankGame\obj\Debug\net8.0\StankGame.pdb
 C:\Users\victo\Desktop\datamatikker\1 semester\programmering\StankGame\StankGame\obj\Debug\net8.0\StankGame.genruntimeconfig.cache
 C:\Users\victo\Desktop\datamatikker\1 semester\programmering\StankGame\StankGame\obj\Debug\net8.0\ref\StankGame.dll
+C:\Users\victo\source\repos\Stank-Game\StankGame\bin\Debug\net8.0\StankGame.exe
+C:\Users\victo\source\repos\Stank-Game\StankGame\bin\Debug\net8.0\StankGame.deps.json
+C:\Users\victo\source\repos\Stank-Game\StankGame\bin\Debug\net8.0\StankGame.runtimeconfig.json
+C:\Users\victo\source\repos\Stank-Game\StankGame\bin\Debug\net8.0\StankGame.dll
+C:\Users\victo\source\repos\Stank-Game\StankGame\bin\Debug\net8.0\StankGame.pdb
+C:\Users\victo\source\repos\Stank-Game\StankGame\obj\Debug\net8.0\StankGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\source\repos\Stank-Game\StankGame\obj\Debug\net8.0\StankGame.AssemblyInfoInputs.cache
+C:\Users\victo\source\repos\Stank-Game\StankGame\obj\Debug\net8.0\StankGame.AssemblyInfo.cs
+C:\Users\victo\source\repos\Stank-Game\StankGame\obj\Debug\net8.0\StankGame.csproj.CoreCompileInputs.cache
+C:\Users\victo\source\repos\Stank-Game\StankGame\obj\Debug\net8.0\StankGame.sourcelink.json
+C:\Users\victo\source\repos\Stank-Game\StankGame\obj\Debug\net8.0\StankGame.dll
+C:\Users\victo\source\repos\Stank-Game\StankGame\obj\Debug\net8.0\refint\StankGame.dll
+C:\Users\victo\source\repos\Stank-Game\StankGame\obj\Debug\net8.0\StankGame.pdb
+C:\Users\victo\source\repos\Stank-Game\StankGame\obj\Debug\net8.0\StankGame.genruntimeconfig.cache
+C:\Users\victo\source\repos\Stank-Game\StankGame\obj\Debug\net8.0\ref\StankGame.dll
